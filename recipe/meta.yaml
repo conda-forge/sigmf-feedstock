@@ -1,4 +1,4 @@
-{% set version = "1.16.2" %}
+{% set version = "1.17.0" %}
 
 package:
   name: sigmf
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/sigmf/sigmf-{{ version }}.tar.gz
-  sha256: 05d6778fc20bef072e822027d1e910eb7c2b92d18bd5ae52d228c6a99c4e8ad2
+  sha256: 7dc7c0bed861eeeec4c190186c678a368ea7f74e8265f29946890bf09b9052d2
 
 build:
   entry_points:
